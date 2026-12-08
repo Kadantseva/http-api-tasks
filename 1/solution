@@ -1,0 +1,11 @@
+GET /users HTTP/1.1 
+Host: localhost
+
+HTTP/1.1 200 OK
+content-type: application/json; charset=utf-8
+content-length: 130
+Date: Wed, 23 Sep 2026 13:27:28 GMT
+Connection: keep-alive
+Keep-Alive: timeout=0
+
+[{"name":"Tota","email":"tota@gmail.com"},{"name":"John","email":"john@smith.us"},{"name":"Jim","email":"morrison@thedoors.com"}]
